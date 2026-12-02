@@ -6,8 +6,6 @@ import kotlinx.coroutines.withContext
 class PlansRepository {
 
     suspend fun getPlans(){
-        withContext(Dispatchers.IO){
-
-        }
+        //ESTABA MAL
     }
 }
